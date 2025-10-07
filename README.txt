@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 Third commit
 =======
 First commit
@@ -7,3 +8,5 @@ First commit
 =======
 second commit
 >>>>>>> parent of 05a606b (third commit)
+=======
+>>>>>>> parent of 45fcda8 (first commit)
